@@ -303,7 +303,69 @@ window.GAMES.forEach(function (g) {
 
 // 플레이 방식과 가격 (원본 페이지 기준). 기본값은 '웹에서 바로 플레이 / 무료'입니다.
 var DOWNLOAD_ONLY = ["sms207"];
-var PAID = ["ribbon"];
+var PAID = ["ribbon",
+  {
+    id: "warship-workshop",
+    title: "워십 워크숍",
+    en: "Warship Workshop",
+    url: "https://antgames.ai/play/warship-workshop/#play",
+    region: "Global",
+    tags: ["전략", "3D", "우주선 조립", "오토배틀러"],
+    ai: "reported",
+    aiNote: "제작사 Ant Games가 Claude Code(Claude Fable 5.2 + Opus 5.5) 및 AI 도구 협업으로 제작했음을 공개함. 비공개 소스 브라우저 게임.",
+    desc: "289종 부품과 30종 선체로 3D 우주 전함을 설계하고 전술을 설정해 90초 자동 전투로 1,000명 온라인 래더에 도전하는 무료 브라우저 전략 게임 (가입 불필요, 페이투윈 없음).",
+    maker: "Ant Games",
+    year: 2026,
+    source: "https://antgames.ai/play/warship-workshop/",
+    hue: 205
+  },
+  {
+    id: "bridge-stress-test",
+    title: "브리지 스트레스 테스트",
+    en: "Bridge Stress Test",
+    url: "https://antgames.ai/play/bridge-stress-test/",
+    region: "Global",
+    tags: ["물리", "시뮬레이션", "다리 건설", "기차"],
+    ai: "reported",
+    aiNote: "제작사 Ant Games가 Claude Code(Claude Fable 5.2 + Opus 5.5) 및 AI 도구 협업으로 제작했음을 공개함. 비공개 소스 브라우저 게임.",
+    desc: "나무·로프·철·강철로 철도 교량을 설계하고 기차를 운행해 압축·인장 응력 색상과 슬로모션 붕괴 리플레이로 검증하는 60레벨 물리 시뮬레이션 (샌드박스·일일 챌린지·레벨 에디터 지원).",
+    maker: "Ant Games",
+    year: 2026,
+    source: "https://antgames.ai/play/bridge-stress-test/",
+    hue: 35
+  },
+  {
+    id: "scarecrow-smasher",
+    title: "허수아비 스매셔",
+    en: "Scarecrow Smasher",
+    url: "https://antgames.ai/play/scarecrow-smasher/",
+    region: "Global",
+    tags: ["액션", "아레나", "서바이버라이크", "3D"],
+    ai: "reported",
+    aiNote: "제작사 Ant Games가 Claude Code(Claude Fable 5.2 + Opus 5.5) 및 AI 도구 협업으로 제작했음을 공개함. 비공개 소스 브라우저 게임.",
+    desc: "이동만으로 사슬에 매달린 철구를 휘둘러 허수아비 8웨이브와 보스 허수아비 왕을 격파하는 무료 3D 아레나 브롤러 (카드 26종+해금 6종, 10개 난이도와 커스텀 모드).",
+    maker: "Ant Games",
+    year: 2026,
+    source: "https://antgames.ai/play/scarecrow-smasher/",
+    hue: 28
+  },
+  {
+    id: "star-against-the-dark",
+    title: "어둠에 맞선 별",
+    en: "Star Against the Dark",
+    url: "https://antgames.ai/play/star-against-the-dark/",
+    region: "Global",
+    tags: ["로그라이트", "우주", "서바이버", "WebGL2"],
+    ai: "reported",
+    aiNote: "제작사 Ant Games가 Claude Code(Claude Fable 5.2 + Opus 5.5) 및 AI 도구 협업으로 제작했음을 공개함. 자체 HDR WebGL2 렌더러 기반 비공개 소스 브라우저 게임.",
+    desc: "신생 별이 되어 공전하는 행성들을 무기로 휘두르고 정렬 빔을 발사하며 5개 시대와 5명의 다단계 보스를 돌파하는 우주 서바이버 로그라이트 (일일 도전·무한 모드 지원).",
+    maker: "Ant Games",
+    year: 2026,
+    source: "https://antgames.ai/play/star-against-the-dark/",
+    hue: 265
+  }
+];
+
 window.GAMES.forEach(function (g) {
   g.dl = DOWNLOAD_ONLY.indexOf(g.id) >= 0;
   g.paid = PAID.indexOf(g.id) >= 0;
